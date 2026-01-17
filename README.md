@@ -30,7 +30,7 @@
 ## 👨‍💻 About Me
 
 ```
-AI Engineer • 3rd Year B.Tech (AI) • SRMIST  
+AI Engineer • Final Year B.Tech (AI) • SRMIST  
 Passionate about ML, RL, Computer Vision, and intelligent automation systems.  
 I build systems that **see, learn, adapt, and deploy in the real world.**  
 Also obsessed with backend architecture, self-hosting, and DevOps workflows.
